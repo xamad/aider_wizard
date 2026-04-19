@@ -1,0 +1,8 @@
+__pycache__/
+*.pyc
+*.log
+sessions.json
+recent_projects.json
+prefs.json
+.env
+*.zip
